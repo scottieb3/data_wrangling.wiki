@@ -60,7 +60,7 @@ For every order initiated on our platform, we will message [1,n] notaries asking
 <tr>
   <td>id</td>
   <td>int</td>
-  <td>identity column</td>
+  <td>unique ID for each search.  An order can have many searches.  A search can have many messages.</td>
   <td>447764</td>
 </tr>
 <tr>
