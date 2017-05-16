@@ -25,7 +25,7 @@
   <td>notary_id</td><td>int</td><td>unique identifier for notary matched</td><td>41768</td>
 </tr>
 <tr>
-  <td>total_notary_fee</td><td>int</td><td>how much the notary was paid</td><td>[100, 80]</td>
+  <td>total_notary_fee</td><td>int</td><td>how much the notary was paid.  This is set by the *company*</td><td>[100, 80]</td>
 </tr>
 <tr>
   <td>city</td><td>varchar</td><td>city where signing occurred</td><td>'Nashville'</td>
